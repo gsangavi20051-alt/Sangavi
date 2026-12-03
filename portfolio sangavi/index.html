@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      (() => {
+        const saved = localStorage.getItem('portfolio-theme');
+        const theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>Sangavi Gunasekaran — AI, Data Analytics &amp; Research Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Sangavi Gunasekaran, Computer Science and Engineering student passionate about Artificial Intelligence, Machine Learning, Data Analytics, and Research."
+    />
+    <meta
+      name="keywords"
+      content="Sangavi Gunasekaran, Computer Science, AI, Machine Learning, Data Analytics, Research, Portfolio, Avinashilingam Institute"
+    />
+    <meta name="author" content="Sangavi Gunasekaran" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sangavi Gunasekaran — AI, Data Analytics & Research" />
+    <meta
+      property="og:description"
+      content="Exploring Intelligence. Transforming Data. Building Meaningful Solutions."
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sangavi Gunasekaran — Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Computer Science & Engineering Student | AI | Data Analytics | Research | Technology"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
